@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Web Otamatone</title>
+</head>
+<body>
+
+    <div class="otamatone-container">
+        <div class="otamatone-head">
+            <div class="eye"></div>
+            <div class="eye"></div>
+            <div class="mouth-line"></div>
+        </div>
+        <div id="stem-controller"></div>
+        <div class="otamatone-tail"></div>
+    </div>
+
+    <section class="controls-panel">
+        <div class="control-group">
+            <label for="volume-slider">Volume</label>
+            <input type="range" id="volume-slider" name="volume" min="0" max="1" step="0.01" value="0.5">
+        </div>
+
+        <div class="control-group">
+            <label for="octave-select">Octave</label>
+            <select name="octave" id="octave-select">
+                <option value="2">2</option>
+                <option value="3" selected>3</option>
+                <option value="4">4</option>
+            </select>
+        </div>
+
+        <div class="control-group">
+            <label for="waveform-select">Waveform</label>
+            <select name="waveform" id="waveform-select">
+                <option value="sine">Sine</option>
+                <option value="square" selected>Square</option>
+                <option value="sawtooth">Sawtooth</option>
+                <option value="triangle">Triangle</option>
+            </select>
+        </div>
+    </section>
+
+    <script src="app.js"></script>
+</body>
+</html>
